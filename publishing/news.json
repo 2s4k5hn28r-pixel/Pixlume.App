@@ -1,10 +1,32 @@
 {
   "schemaVersion": 1,
-  "revision": "35b11b8d27d2bc12ecf5288c47a10fe5f03c8fff9eb1944396273561a2bcf4a8",
+  "revision": "46d21f064dc3e68fa4fba6d9c784426b8419132615e3db815a82b2b219b63241",
   "homePageURL": "https://pixlume.app",
   "feedURL": "https://pixlume.app/api/news",
-  "updatedAt": "2026-11-12T03:39:18.435Z",
+  "updatedAt": "2026-12-02T23:44:57.250Z",
   "announcements": [
+    {
+      "id": "6dbe604e-c615-40a8-8f3e-4b9d4efe74af",
+      "title": "New Upcoming update",
+      "summary": "Thank you to all of you for using Pixlume!\r\nWe are expecting to get a new release soon. Fixing some bugs reported by you and new features .",
+      "publishedAt": "2026-12-02T23:44:57.250Z",
+      "updatedAt": "2026-12-02T23:44:57.250Z",
+      "category": "news",
+      "categoryLabel": "Pixlume News",
+      "body": "We anticipate a new release shortly, which will address the bugs you reported and introduce new features. We will also incorporate help features and tutorials. Please note that upon your initial update, you will receive a welcome page and tutorial; you will be able to skip it, and an option to redo the tutorial will be available on the help bar.",
+      "bodyMarkdown": "We anticipate a new release shortly, which will address the bugs you reported and introduce new features. We will also incorporate help features and tutorials. Please note that upon your initial update, you will receive a welcome page and tutorial; you will be able to skip it, and an option to redo the tutorial will be available on the help bar.",
+      "url": "https://pixlume.app/news/new-upcoming-update",
+      "featured": false,
+      "pinned": true,
+      "date": "2026-12-02T23:44:57.250Z",
+      "showInApp": true,
+      "kind": "announcement",
+      "description": "Thank you to all of you for using Pixlume!\r\nWe are expecting to get a new release soon. Fixing some bugs reported by you and new features .",
+      "platforms": [
+        "macOS",
+        "iPadOS"
+      ]
+    },
     {
       "id": "9b43e2f7-2f01-4c68-84d6-c606b14dfc22",
       "title": "Pixlume 0.9.3 & 0.9.4 Beta Released — Major Improvements, New Features & Bug Fixes",
