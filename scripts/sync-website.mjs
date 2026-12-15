@@ -45,6 +45,6 @@ try{
    execFileSync('git',['commit','-m',`Sync Pixlume publishing ${feed.revision.slice(0,12)}`]);
    execFileSync('git',['push','origin','HEAD:main']);
   }
- });
+ },{allowBulkRemoval:process.env.ALLOW_BULK_REMOVAL==='true'});
  console.log(`Synchronized revision ${feed.revision}`);
 }catch(e){console.error('Pixlume sync failed:',e instanceof Error?e.message:'Unknown error');process.exitCode=1;}finally{await rm(temp,{recursive:true,force:true});}
