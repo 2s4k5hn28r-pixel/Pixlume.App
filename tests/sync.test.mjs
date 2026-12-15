@@ -9,3 +9,12 @@ test('stable IDs reconcile creation, editing, asset changes, unpublishing and de
  await assert.rejects(()=>reconcile({...feed,revision:'invalid',releases:[]},api));assert.equal(rows.length,1);
  feed.releases=[];await reconcile(feed,api);assert.equal(rows.length,0);assert.ok(snapshots>=4);
 });
+test('a blank or half-restored website never deletes GitHub releases',async()=>{
+ const rows=['a','b','c'].map((id,i)=>({id:i+1,body:`<!-- pixlume-release:${id} -->`}));let writes=0;
+ const api={list:async()=>structuredClone(rows),create:async()=>writes++,update:async()=>writes++,remove:async()=>writes++,asset:async()=>writes++,snapshot:async()=>writes++};
+ const feed=releases=>({schemaVersion:1,revision:'b'.repeat(64),homePageURL:'https://pixlume.app',announcements:[],releases:releases.map(id=>({id,title:id,version:'1.0',publishedAt:'2026-11-03T00:00:00Z',bodyMarkdown:'',url:'https://pixlume.app/releases/1.0',downloadURL:null}))});
+ await assert.rejects(()=>reconcile(feed([]),api),/nothing was changed/);
+ await assert.rejects(()=>reconcile(feed(['a']),api),/missing 2/);
+ rows.length=1;await assert.rejects(()=>reconcile(feed([]),api),/nothing was changed/);
+ assert.equal(writes,0);await reconcile(feed([]),api,{allowBulkRemoval:true});assert.equal(writes,2);
+});
