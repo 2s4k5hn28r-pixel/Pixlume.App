@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": "46d21f064dc3e68fa4fba6d9c784426b8419132615e3db815a82b2b219b63241",
+  "revision": "69547f66821090c66cb7f2195be6ab618738ef0c9e481db562e1c3b268a479ba",
   "homePageURL": "https://pixlume.app",
   "feedURL": "https://pixlume.app/api/news",
-  "updatedAt": "2026-12-02T23:44:57.250Z",
+  "updatedAt": "2026-12-19T01:59:49.650Z",
   "announcements": [
     {
       "id": "6dbe604e-c615-40a8-8f3e-4b9d4efe74af",
@@ -117,6 +117,29 @@
     }
   ],
   "releases": [
+    {
+      "id": "37b62dfd-0c95-4cf7-9f2d-de47c0670694",
+      "kind": "release",
+      "title": "Pixlume 0.9.5 — Pixlume 0.9.5 BETA",
+      "description": "Pixlume 0.9.5 introduces a redesigned welcome experience, interactive guided tours, and a first look at Lùmi, your intelligent creative companion. This update also brings improvements to document editing, printing, usability, performance, and overall stability for a smoother and more intuitive creative experience.",
+      "version": "0.9.5",
+      "build": "49",
+      "publishedAt": "2026-12-09T23:13:00.000Z",
+      "updatedAt": "2026-12-19T01:59:49.650Z",
+      "platforms": [
+        "macOS"
+      ],
+      "minimumOS": "macOS 14 Sonoma",
+      "architectures": "Apple silicon and Intel",
+      "bodyMarkdown": "Pixlume 0.9.5 introduces a redesigned welcome experience, interactive guided tours, and a first look at Lùmi, your intelligent creative companion. This update also brings improvements to document editing, printing, usability, performance, and overall stability for a smoother and more intuitive creative experience.\n\n## New features\n* New Welcome Experience: A redesigned onboarding experience introducing Pixlume and its creative workspaces.\r\n* Meet Lùmi: Introducing Pixlume’s animated creative companion.\r\n* Interactive Guided Tours: Discover Pixlume’s tools through step-by-step guidance.\r\n* Improved Subject Detection: Enhanced subject recognition for more precise selections and background removal.\r\n* Unified Workspace: Integrated document tabs, improved navigation, and quick access to Home.\r\n* Text Warp: Create artistic text effects with 15 distortion presets and customizable controls.\r\n* Improved AutoSave and Recovery: Enhanced automatic saving and document recovery.\n\n## Improvements\n* Improved subject detection accuracy and background removal controls.\r\n* Enhanced mask refinement with more precise editing options.\r\n* Improved document tab management and workspace navigation.\r\n* Enhanced AutoSave, document recovery, and document closing behavior.\r\n* Improved interface consistency across Pixlume Design and Pixlume Write.\r\n* Improved onboarding and guided tutorial experience.\r\n* General usability, performance, and stability improvements.\n\n## Bug fixes\n- Fixed document closing issues when multiple documents are open.\r\n- Fixed conflicts between AutoSave and document closing.\r\n- Fixed recovery files remaining after discarding unsaved changes.\r\n- Fixed overlapping document-close operations.\r\n- Fixed background removal mask compatibility issues.\r\n- Fixed onboarding and guided tour activation issues.",
+      "url": "https://pixlume.app/releases/0.9.5",
+      "downloadURL": "https://pixlume.app/api/releases/37b62dfd-0c95-4cf7-9f2d-de47c0670694/download",
+      "fileName": "Pixlume.zip",
+      "fileSize": "31811539",
+      "sha256": "3973326ed8bf6776ffa4fbe16800b944c80aca2fd7f7618c7d733bab3ddcf4fd",
+      "githubReleaseURL": "https://github.com/2s4k5hn28r-pixel/Pixlume.App/releases/tag/pixlume-37b62dfd-0c95-4cf7-9f2d-de47c0670694",
+      "githubDownloadURL": "https://github.com/2s4k5hn28r-pixel/Pixlume.App/releases/download/pixlume-37b62dfd-0c95-4cf7-9f2d-de47c0670694/Pixlume-37b62dfd-0c95-4cf7-9f2d-de47c0670694-3973326ed8bf6776ffa4fbe16800b944c80aca2fd7f7618c7d733bab3ddcf4fd.zip"
+    },
     {
       "id": "e035f4c5-4468-43e4-860d-13e02a79b132",
       "kind": "release",
@@ -257,25 +280,25 @@
     }
   ],
   "latestRelease": {
-    "id": "e035f4c5-4468-43e4-860d-13e02a79b132",
+    "id": "37b62dfd-0c95-4cf7-9f2d-de47c0670694",
     "kind": "release",
-    "title": "Pixlume 0.9.4 — Pixlume 0.9.4 Beta",
-    "description": "Pixlume 0.9.4 Beta (Build 48) focuses on improving stability, document management, and workflow efficiency. This update fixes the Don’t Save behavior, introduces a 10-document limit to prevent crashes, and streamlines Photoshop PSD imports by opening files directly without unnecessary conversion dialogs. These improvements deliver a smoother and more reliable Pixlume experience on macOS.",
-    "version": "0.9.4",
-    "build": "48",
-    "publishedAt": "2026-11-12T03:27:00.000Z",
-    "updatedAt": "2026-11-12T03:29:20.986Z",
+    "title": "Pixlume 0.9.5 — Pixlume 0.9.5 BETA",
+    "description": "Pixlume 0.9.5 introduces a redesigned welcome experience, interactive guided tours, and a first look at Lùmi, your intelligent creative companion. This update also brings improvements to document editing, printing, usability, performance, and overall stability for a smoother and more intuitive creative experience.",
+    "version": "0.9.5",
+    "build": "49",
+    "publishedAt": "2026-12-09T23:13:00.000Z",
+    "updatedAt": "2026-12-19T01:59:49.650Z",
     "platforms": [
       "macOS"
     ],
     "minimumOS": "macOS 14 Sonoma",
     "architectures": "Apple silicon and Intel",
-    "bodyMarkdown": "Pixlume 0.9.4 Beta (Build 48) focuses on improving stability, document management, and workflow efficiency. This update fixes the Don’t Save behavior, introduces a 10-document limit to prevent crashes, and streamlines Photoshop PSD imports by opening files directly without unnecessary conversion dialogs. These improvements deliver a smoother and more reliable Pixlume experience on macOS.\n\n## New features\n10-Document Workspace Limit: Pixlume now supports up to 10 open documents simultaneously, preventing users from exceeding the workspace’s supported capacity.\r\n \r\n\r\nYou should now be getting a message when a new update is available.\n\n## Improvements\nAutomatic PSD Opening: Photoshop PSD files now open directly in Pixlume Design without requiring a conversion confirmation.\r\n\r\nImproved Workspace Stability: Document management has been optimized by limiting the number of simultaneously open tabs to 10.\n\n## Bug fixes\nDon’t Save Fix: Fixed an issue where selecting “Don’t Save” failed to fully discard a document’s unsaved changes, resulting in unnecessary warnings when closing Pixlume.\r\n\r\nMultiple Tab Crash Fix: Fixed crashes caused by attempting to open too many documents simultaneously. Pixlume now enforces a maximum of 10 open document tabs.\r\n\r\nPSD Import Fix: Removed the unnecessary conversion pop-up when opening Photoshop PSD files, allowing documents to open directly.",
-    "url": "https://pixlume.app/releases/0.9.4",
-    "downloadURL": "https://pixlume.app/api/releases/e035f4c5-4468-43e4-860d-13e02a79b132/download",
+    "bodyMarkdown": "Pixlume 0.9.5 introduces a redesigned welcome experience, interactive guided tours, and a first look at Lùmi, your intelligent creative companion. This update also brings improvements to document editing, printing, usability, performance, and overall stability for a smoother and more intuitive creative experience.\n\n## New features\n* New Welcome Experience: A redesigned onboarding experience introducing Pixlume and its creative workspaces.\r\n* Meet Lùmi: Introducing Pixlume’s animated creative companion.\r\n* Interactive Guided Tours: Discover Pixlume’s tools through step-by-step guidance.\r\n* Improved Subject Detection: Enhanced subject recognition for more precise selections and background removal.\r\n* Unified Workspace: Integrated document tabs, improved navigation, and quick access to Home.\r\n* Text Warp: Create artistic text effects with 15 distortion presets and customizable controls.\r\n* Improved AutoSave and Recovery: Enhanced automatic saving and document recovery.\n\n## Improvements\n* Improved subject detection accuracy and background removal controls.\r\n* Enhanced mask refinement with more precise editing options.\r\n* Improved document tab management and workspace navigation.\r\n* Enhanced AutoSave, document recovery, and document closing behavior.\r\n* Improved interface consistency across Pixlume Design and Pixlume Write.\r\n* Improved onboarding and guided tutorial experience.\r\n* General usability, performance, and stability improvements.\n\n## Bug fixes\n- Fixed document closing issues when multiple documents are open.\r\n- Fixed conflicts between AutoSave and document closing.\r\n- Fixed recovery files remaining after discarding unsaved changes.\r\n- Fixed overlapping document-close operations.\r\n- Fixed background removal mask compatibility issues.\r\n- Fixed onboarding and guided tour activation issues.",
+    "url": "https://pixlume.app/releases/0.9.5",
+    "downloadURL": "https://pixlume.app/api/releases/37b62dfd-0c95-4cf7-9f2d-de47c0670694/download",
     "fileName": "Pixlume.zip",
-    "fileSize": "13649722",
-    "sha256": "a53d8612effc8432fcc787202d51caef39ffe483ad9ebeec4ea4ebdbb5867d0f"
+    "fileSize": "31811539",
+    "sha256": "3973326ed8bf6776ffa4fbe16800b944c80aca2fd7f7618c7d733bab3ddcf4fd"
   },
   "updateNotification": {
     "title": "A New Pixlume Update Is Available!",
